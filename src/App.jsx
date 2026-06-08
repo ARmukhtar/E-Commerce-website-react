@@ -1,5 +1,5 @@
 import React from 'react'
-import Header from './component/header'
+import Header from './component/Header'
 import './App.css'
 import Navbar from './component/Navbar'
 import ProductList from './component/ProductList'
